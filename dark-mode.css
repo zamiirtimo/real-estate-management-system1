@@ -1,0 +1,306 @@
+/* Dark Mode Styles */
+body.dark-mode {
+    background: #1a1a2b;
+    color: #fff;
+}
+
+body.dark-mode .wrapper {
+    background: #1a1a2b;
+}
+
+body.dark-mode #content {
+    background: #1a1a2b;
+}
+
+body.dark-mode .navbar {
+    background: #16213e !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+body.dark-mode .navbar .nav-link {
+    color: #a2a3b7 !important;
+}
+
+body.dark-mode .navbar .nav-link:hover {
+    color: #fff !important;
+}
+
+body.dark-mode .navbar-brand h5 {
+    color: #fff;
+}
+
+body.dark-mode .card {
+    background: #16213e;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    border: 1px solid #2a2a3a;
+}
+
+body.dark-mode .card:hover {
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+body.dark-mode .card-header {
+    background: #1a1a2b;
+    border-bottom-color: #2a2a3a;
+    color: #fff;
+}
+
+body.dark-mode .card-header h5 {
+    color: #fff;
+}
+
+body.dark-mode .card-header.bg-white {
+    background: #1a1a2b !important;
+}
+
+body.dark-mode .table {
+    color: #fff;
+}
+
+body.dark-mode .table thead th {
+    border-bottom-color: #2a2a3a;
+    color: #a2a3b7;
+}
+
+body.dark-mode .table tbody tr:hover {
+    background-color: #1e1e30;
+}
+
+body.dark-mode .table td,
+body.dark-mode .table th {
+    border-color: #2a2a3a;
+}
+
+body.dark-mode .text-muted {
+    color: #a2a3b7 !important;
+}
+
+body.dark-mode .dropdown-menu {
+    background: #16213e;
+    border-color: #2a2a3a;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+body.dark-mode .dropdown-item {
+    color: #a2a3b7;
+}
+
+body.dark-mode .dropdown-item:hover {
+    background: #1e1e30;
+    color: #fff;
+}
+
+body.dark-mode .dropdown-divider {
+    border-color: #2a2a3a;
+}
+
+body.dark-mode .btn-link {
+    color: #fff;
+}
+
+body.dark-mode .btn-link:hover {
+    color: var(--primary-color);
+}
+
+body.dark-mode .list-group-item {
+    background: #16213e;
+    border-color: #2a2a3a;
+    color: #fff;
+}
+
+body.dark-mode .list-group-item:hover {
+    background: #1e1e30;
+}
+
+body.dark-mode .modal-content {
+    background: #16213e;
+    color: #fff;
+    border-color: #2a2a3a;
+}
+
+body.dark-mode .modal-header {
+    background: #1a1a2b;
+    border-bottom-color: #2a2a3a;
+}
+
+body.dark-mode .modal-footer {
+    border-top-color: #2a2a3a;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+    background: #1a1a2b;
+    border-color: #2a2a3a;
+    color: #fff;
+}
+
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+    background: #1a1a2b;
+    color: #fff;
+    border-color: var(--primary-color);
+}
+
+body.dark-mode .form-control::placeholder {
+    color: #6c757d;
+}
+
+body.dark-mode .input-group-text {
+    background: #1a1a2b;
+    border-color: #2a2a3a;
+    color: #a2a3b7;
+}
+
+body.dark-mode .alert {
+    background: #1a1a2b;
+    color: #fff;
+    border-color: #2a2a3a;
+}
+
+body.dark-mode .alert-success {
+    background: rgba(132, 250, 176, 0.2);
+    color: #84fab0;
+}
+
+body.dark-mode .alert-danger {
+    background: rgba(240, 147, 251, 0.2);
+    color: #f093fb;
+}
+
+body.dark-mode .alert-warning {
+    background: rgba(250, 217, 97, 0.2);
+    color: #fad961;
+}
+
+body.dark-mode .progress {
+    background: #1a1a2b;
+}
+
+body.dark-mode .pagination .page-link {
+    background: #16213e;
+    border-color: #2a2a3a;
+    color: #a2a3b7;
+}
+
+body.dark-mode .pagination .page-link:hover {
+    background: #1e1e30;
+    color: #fff;
+}
+
+body.dark-mode .pagination .page-item.active .page-link {
+    background: var(--primary-gradient);
+    border-color: var(--primary-color);
+    color: #fff;
+}
+
+body.dark-mode .border {
+    border-color: #2a2a3a !important;
+}
+
+body.dark-mode hr {
+    border-color: #2a2a3a;
+}
+
+body.dark-mode .bg-light {
+    background-color: #1a1a2b !important;
+}
+
+body.dark-mode .text-dark {
+    color: #fff !important;
+}
+
+body.dark-mode .shadow-sm {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3) !important;
+}
+
+/* Dark mode scrollbar */
+body.dark-mode ::-webkit-scrollbar-track {
+    background: #1a1a2b;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Dark mode specific components */
+body.dark-mode .icon-circle.bg-white {
+    background: rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(10px);
+}
+
+body.dark-mode .badge.bg-success {
+    background: rgba(132, 250, 176, 0.3) !important;
+    color: #84fab0;
+}
+
+body.dark-mode .badge.bg-warning {
+    background: rgba(250, 217, 97, 0.3) !important;
+    color: #fad961;
+}
+
+body.dark-mode .badge.bg-danger {
+    background: rgba(240, 147, 251, 0.3) !important;
+    color: #f093fb;
+}
+
+body.dark-mode .badge.bg-info {
+    background: rgba(143, 211, 244, 0.3) !important;
+    color: #8fd3f4;
+}
+
+body.dark-mode .badge.bg-primary {
+    background: rgba(102, 126, 234, 0.3) !important;
+    color: #667eea;
+}
+
+/* Dark mode charts customization */
+body.dark-mode canvas {
+    filter: brightness(0.8);
+}
+
+/* Dark mode select2 */
+body.dark-mode .select2-container--bootstrap-5 .select2-selection {
+    background: #1a1a2b;
+    border-color: #2a2a3a !important;
+}
+
+body.dark-mode .select2-container--bootstrap-5 .select2-selection__rendered {
+    color: #fff !important;
+}
+
+body.dark-mode .select2-dropdown {
+    background: #16213e;
+    border-color: #2a2a3a;
+}
+
+body.dark-mode .select2-results__option {
+    color: #a2a3b7;
+}
+
+body.dark-mode .select2-results__option--highlighted {
+    background: #1e1e30 !important;
+    color: #fff !important;
+}
+
+/* Dark mode dataTables */
+body.dark-mode .dataTables_wrapper .dataTables_length,
+body.dark-mode .dataTables_wrapper .dataTables_filter,
+body.dark-mode .dataTables_wrapper .dataTables_info,
+body.dark-mode .dataTables_wrapper .dataTables_paginate {
+    color: #a2a3b7;
+}
+
+body.dark-mode .dataTables_wrapper .dataTables_filter input {
+    background: #1a1a2b;
+    border-color: #2a2a3a;
+    color: #fff;
+}
+
+body.dark-mode .dataTables_wrapper .dataTables_paginate .paginate_button {
+    color: #a2a3b7 !important;
+}
+
+body.dark-mode .dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: var(--primary-gradient) !important;
+    color: #fff !important;
+}
